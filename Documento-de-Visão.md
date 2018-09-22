@@ -1,0 +1,212 @@
+## Histórico de Revisão
+
+| Data | Versão | Descrição | Autor(es) |
+|:--:|:--:|:--:|:--:|
+| 22/09/2018 | 0.1 | Criação do documento | Gabriela Moraes |
+
+## Sumário
+
+1.[Introdução](#1-introdução)  
+1.1. [Propósito](#11-propósito)  
+1.2. [Escopo](#12-escopo)  
+1.3. [Definições, acrônimos e abreviações](#13-definições-acrônimos-e-abreviações)  
+1.4. [Referências](#14-referências)  
+1.5. [Visão Geral](#15-visão-geral)  
+2. [Posicionamento](#2-posicionamento)  
+2.1. [Oportunidade de Negócios](#21-oportunidade-de-negócios)  
+2.2. [Instrução do problema](#22-instrução-do-problema)  
+2.3. [Instrução de Posição do Produto](#23-instrução-de-posição-do-produto)  
+3. [Descrições da parte interessada e do usuário](#3-descrições-da-parte-interessada-e-do-usuário)  
+3.1. [Demográficos de Mercado](#31-demográficos-de-mercado)
+3.2. [Resumo da Parte Interessada](#32-resumo-da-parte-interessada)  
+3.3. [Resumo do Usuário](#33-resumo-do-usuário)  
+3.4. [Ambiente de usuário](#34-ambiente-de-usuário)  
+3.5. [Perfis das Partes Interessadas](#36-perfis-das-partes-interessadas)  
+3.6. [Perfis dos usuários](#36-perfis-dos-usuários)    
+3.7. [Principais Necessidades da Parte Interessada ou do Usuário](#37-principais-necessidades-da-parte-interessada-ou-do-usuário)  
+3.8. [Alternativas e Concorrência](#38-alternativas-e-concorrência)  
+4. [Visão geral do produto](#4-visão-geral-do-produto)  
+4.1. [Perspectiva do Produto](#41-perspectiva-do-produto)  
+4.2. [Resumo das Capacidades](#42-resumo-das-capacidades)  
+4.3. [Suposições e Dependências](#43-suposições-e-dependências)  
+4.4. [Custo e Precificação](#44-custo-precifição) 
+4.5. [Licenciamento e Instalação](#45-licenciamento-e-instalação)  
+5. [Recursos do produto](#5-recursos-do-produto)  
+5.1. [Recurso 1](#51-recurso-1)  
+5.2. [Recurso 2](#52-recurso-2)   
+6. [Restrições](#6-restrições)  
+7. [Faixas de qualidade](#7-faixas-de-qualidade)  
+8. [Procedência e Prioridade](#8-procedência-e-prioridade)  
+9. [Outros requisitos do produto](#9-outros-requisitos-do-produto)  
+9.1. [Padrões Aplicáveis](#91-padroes-aplicaveis)
+9.2. [Requisitos do sistema](#92-requisitos-do-sistema)  
+9.3. [Requisitos de desempenho](#93-requisitos-de-desempenho)  
+9.4. [Requisitos Ambientais](#94-requisitos-ambientais)  
+10. [Requisitos de Documentação](#10-desenvolvimento-do-documento) 
+10.1. [Notas sobre a liberação, arquivo Leia-me](#101-notas-sobre-a-liberação)  
+10.2. [Ajuda Online](#102-ajuda-online)  
+10.3. [Guias de Instalação](#103-guais-de-instalação)  
+10.4. [Rótulo e Embalagem](#104-rotulo-e-embalagem)
+11. [Apêndice 1 - Atributos do Recurso](#11-) 
+11.1. [Status](#111-status) 
+11.2. [Benefício](#112-beneficio)
+11.3. [Esforço](#113-esforco)
+11.4. [Risco](#114-risco)
+11.5. [Estabilidade](#115-estabilidade)
+11.6. [Liberação de destino](#116-liberacao-de-destino)
+11.7. [Designado Para](#117-designado-para)
+11.8. [Motivo](#118-Motivo)
+12. [Referências Bibliográficas](#11-referencias-bibliograficas) 
+
+# 1. Introdução
+<p align="justify"></p>
+
+## 1.1. Propósito
+<p align="justify"></p>
+
+## 1.2. Escopo
+<p align="justify"></p>
+
+## 1.3. Definições, acrônimos e abreviações
+<p align="justify"></p>
+
+## 1.4. Referências
+<p align="justify"></p>
+
+## 1.5. Visão Geral
+<p align="justify"></p>
+
+# 2. Posicionamento 
+<p align="justify"></p>
+
+## 2.1. Oportunidade de Negócios
+<p align="justify"></p>
+
+## 2.2. Instrução do problema
+<p align="justify"></p>
+
+## 2.3. Instrução de Posição do Produto
+<p align="justify"></p>
+
+# 3. Descrições da parte interessada e do usuário
+<p align="justify"></p>
+
+## 3.1. Demográficos de Mercado
+<p align="justify"></p>
+
+## 3.2. Resumo da Parte Interessada
+<p align="justify"></p>
+
+## 3.3. Resumo do Usuário  
+<p align="justify"></p>
+
+## 3.4. Ambiente de usuário  
+<p align="justify"></p>
+
+## 3.5. Perfis das Partes Interessadas
+<p align="justify"></p>
+
+## 3.6. Perfis dos usuários    
+<p align="justify"></p>
+
+## 3.7. Principais Necessidades da Parte Interessada ou do Usuário  
+<p align="justify"></p>
+
+## 3.8. Alternativas e Concorrência
+<p align="justify"></p>
+
+# 4. Visão geral do produto 
+<p align="justify"></p>
+
+## 4.1. Perspectiva do Produto
+<p align="justify"></p>
+
+## 4.2. Resumo das Capacidades
+<p align="justify"></p>
+
+## 4.3. Suposições e Dependências
+<p align="justify"></p>
+
+## 4.4. Custo e Precificação 
+<p align="justify"></p>
+
+## 4.5. Licenciamento e Instalação
+<p align="justify"></p>
+
+# 5. Recursos do produto
+<p align="justify"></p>
+
+## 5.1. Recurso 1
+<p align="justify"></p>
+
+## 5.2. Recurso 2 
+<p align="justify"></p>
+
+# 6. Restrições
+<p align="justify"></p>
+
+# 7. Faixas de qualidade 
+<p align="justify"></p>
+
+# 8. Procedência e Prioridade
+<p align="justify"></p>
+
+# 9. Outros requisitos do produto
+<p align="justify"></p>
+
+## 9.1. Padrões Aplicáveis
+<p align="justify"></p>
+
+## 9.2. Requisitos do sistema
+<p align="justify"></p>
+
+## 9.3. Requisitos de desempenho
+<p align="justify"></p>
+
+## 9.4. Requisitos Ambientais
+<p align="justify"></p>
+
+# 10. Requisitos de Documentação
+<p align="justify"></p>
+
+## 10.1. Notas sobre a liberação, arquivo Leia-me
+<p align="justify"></p>
+
+## 10.2. Ajuda Online
+<p align="justify"></p>
+
+## 10.3. Guias de Instalação
+<p align="justify"></p>
+
+## 10.4. Rótulo e Embalagem
+<p align="justify"></p>
+
+# 11. Apêndice 1 - Atributos do Recurso 
+<p align="justify"></p>
+
+## 11.1. Status 
+<p align="justify"></p>
+
+## 11.2. Benefício
+<p align="justify"></p>
+
+## 11.3. Esforço
+<p align="justify"></p>
+
+## 11.4. Risco
+<p align="justify"></p>
+
+## 11.5. Estabilidade
+<p align="justify"></p>
+
+## 11.6. Liberação de destino
+<p align="justify"></p>
+
+## 11.7. Designado Para
+<p align="justify"></p>
+
+## 11.8. Motivo
+<p align="justify"></p>
+
+# 12. Referências Bibliográficas
+<p align="justify">Este documento segue o modelo de Documento de Visão do IBM Knowledge Center para acessá-lo <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_4.0.6/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html">clique aqui</a></p>
