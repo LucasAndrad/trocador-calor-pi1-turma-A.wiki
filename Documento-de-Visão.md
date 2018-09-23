@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
 | 22/09/2018 | 0.1 | Criação do documento | Gabriela Moraes |
+| 22/09/2018 | 0.2 | Adição da Introdução (Tópico 1) | Gabriela Moraes |
 
 ## Sumário
 
@@ -56,10 +57,8 @@
 11.6. [Liberação de destino](#116-liberação-de-destino)  
 11.7. [Designado Para](#117-designado-para)  
 11.8. [Motivo](#118-motivo)  
-12. [Referências Bibliográficas](#12-referências-bibliográficas) 
 
 # 1. Introdução
-<p align="justify"></p>
 
 ## 1.1. Propósito
 <p align="justify"></p>
@@ -68,10 +67,14 @@
 <p align="justify"></p>
 
 ## 1.3. Definições, acrônimos e abreviações
-<p align="justify"></p>
+Algumas definições, acrônimos e abreviações são utilizadas neste projeto, como:
+- PI - Projeto Integrador
+- UnB - Universidade de Brasília
 
 ## 1.4. Referências
-<p align="justify"></p>
+- [Documento de Visão do IBM Knowledge Center](https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_4.0.6/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html)
+- [Projeto SIGS - Documento de Visão](https://github.com/fga-eps-mds/2017.1-SIGS/wiki/Documento-de-Vis%C3%A3o)
+- [Projeto Merenda Mais - Documento de Visão](https://github.com/fga-eps-mds/2017.2-MerendaMais/wiki/Documento-de-Vis%C3%A3o)
 
 ## 1.5. Visão Geral
 <p align="justify"></p>
@@ -207,6 +210,3 @@
 
 ## 11.8. Motivo
 <p align="justify"></p>
-
-# 12. Referências Bibliográficas
-<p align="justify">Este documento segue o modelo de Documento de Visão do IBM Knowledge Center para acessá-lo <a href="https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_4.0.6/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html">clique aqui</a></p>
