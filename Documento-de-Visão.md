@@ -4,6 +4,7 @@
 |:--:|:--:|:--:|:--:|
 | 22/09/2018 | 0.1 | Criação do documento | Gabriela Moraes |
 | 22/09/2018 | 0.2 | Adição da Introdução (Tópico 1) | Gabriela Moraes |
+| 23/09/2018 | 0.3 | Adição do tópico Produto (Tópico 2) | Guilherme Siqueira |
 
 ## Sumário
 
@@ -13,8 +14,8 @@
 1.3. [Definições, acrônimos e abreviações](#13-definições-acrônimos-e-abreviações)  
 1.4. [Referências](#14-referências)  
 1.5. [Visão Geral](#15-visão-geral)  
-2. [Posicionamento](#2-posicionamento)  
-2.1. [Oportunidade de Negócios](#21-oportunidade-de-negócios)  
+2. [Produto](#2-produto)  
+2.1. [Contexto](#21-contexto)  
 2.2. [Instrução do problema](#22-instrução-do-problema)  
 2.3. [Instrução de Posição do Produto](#23-instrução-de-posição-do-produto)  
 3. [Descrições da parte interessada e do usuário](#3-descrições-da-parte-interessada-e-do-usuário)    
@@ -80,14 +81,21 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 ## 1.5. Visão Geral
 <p align="justify">Este documento visa descrever os detalhes sobre as características do software a ser implementado e suas técnicas para a execução do mesmo. O documento é divido em tópicos.</p>
 
-# 2. Posicionamento 
+# 2. Produto 
 <p align="justify"></p>
 
-## 2.1. Oportunidade de Negócios
-<p align="justify"></p>
+## 2.1. Contexto
+<p align="justify">Este projeto visa a construção de um trocador de calor para a disciplina de Projeto Integrador 1 (PI 1) da Universidade de Brasília - Campus Gama. A disciplina de Projeto Integrador 1 é obrigatória para todos os cursos do Campus Gama da Universidade de Brasília, sendo eles Engenharia Aeroespacial, Engenharia Automotiva, Engenharia de Energia, Engenharia de Software e Engenharia Eletrônica. A disciplina busca a integração entre os estudantes dessas engenharias em torno de um projeto que integre o conhecimento de todos esses futuros profissionais.     </p>
+<p align="justify">Os estudantes da turma A da disciplina de PI 1 estão responsáveis pela construção de um Trocador de Calor com sistema de monitoramento de temperatura dele via software com dados capturados por sensores.
+</p>
 
-## 2.2. Instrução do problema
-<p align="justify"></p>
+## 2.2. Instrução do problema<table>
+  <tr><th> O problema de         </th><td>monitorar a transferência eficiente de calor de um meio pro outro do trocador</td></tr>
+  <tr><th> afeta                 </th><td>professores e alunos da Universidade de Brasília</td></tr>
+  <tr><th> cujo impacto é        </th><td>pouca informação sobre o processo de troca de calor entre os meios, sendo difícil saber a variação de temperatura alcançada</td></tr>
+  <tr><th> uma boa solução seria </th><td>um sistema capaz de monitorar a variação de temperatura alcançada pelo trocador de calor, informando ao usuário se o trocador é eficiente ou não.</td></tr>
+</table>
+
 
 ## 2.3. Instrução de Posição do Produto
 <p align="justify"></p>
