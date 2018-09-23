@@ -61,15 +61,16 @@
 # 1. Introdução
 
 ## 1.1. Propósito
-<p align="justify"></p>
+<p align="justify">Este documento de visão tem como propósito detalhar diversos aspectos envolvidos no desenvolvimento da parte de software do projeto e construção de um trocador de calor para a disciplina de Projeto Integrador(PI). </p>
 
 ## 1.2. Escopo
-<p align="justify"></p>
+<p align="justify">Este projeto tem como finalidade facilitar a visualização do usuário em relação à aspectos relacionados ao trocador de calor como a temperatura do líquido na entrada e na saída, simulações, históricos de temperatura, entre outros, por meio de uma aplicação desktop. </p>
 
 ## 1.3. Definições, acrônimos e abreviações
 Algumas definições, acrônimos e abreviações são utilizadas neste projeto, como:
-- PI - Projeto Integrador
-- UnB - Universidade de Brasília
+- FGA:  Faculdade do Gama - Campus da Universidade de Brasília localizado no Gama.
+- PI:  Projeto Integrador
+- UnB:  Universidade de Brasília
 
 ## 1.4. Referências
 - [Documento de Visão do IBM Knowledge Center](https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_4.0.6/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html)
@@ -77,7 +78,7 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 - [Projeto Merenda Mais - Documento de Visão](https://github.com/fga-eps-mds/2017.2-MerendaMais/wiki/Documento-de-Vis%C3%A3o)
 
 ## 1.5. Visão Geral
-<p align="justify"></p>
+<p align="justify">Este documento visa descrever os detalhes sobre as características do software a ser implementado e suas técnicas para a execução do mesmo. O documento é divido em tópicos.</p>
 
 # 2. Posicionamento 
 <p align="justify"></p>
