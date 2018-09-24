@@ -141,10 +141,10 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 <p align="justify">Na imagem do trocador de calor deve ser mostrado a posição dos 4 sensores e suas respectivas temperaturas.</p>
 
 ### 3. Possuir um campo para visualização do histórico de temperaturas
-<p align="justify">A aplicação deve possuir uma tabela que armazene o histórico de temperaturas dos trocador de calor.</p>
+<p align="justify">A aplicação deve possuir uma tabela que armazene o histórico de temperaturas do trocador de calor.</p>
 
 ### 4. Mostrar status da troca de temperatura
-<p align="justify">A aplicação deve permitir que o usuário visualize o status da troca de calor. Nesse status será indicado ao usuário se a troca está ocorrendo de forma correta, caso a troca esteja fora do planejado o usuário será alertado.</p>
+<p align="justify">A aplicação deve permitir que o usuário visualize o status da troca de calor. Nesse status será indicado ao usuário se a troca está ocorrendo normalmente, caso a troca esteja fora do normal o usuário será alertado.</p>
 
 ### 5. Realizar simulações
 <p align="justify">A aplicação deverá realizar simulações de troca de temperatura.</p>
