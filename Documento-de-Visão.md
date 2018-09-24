@@ -5,6 +5,7 @@
 | 22/09/2018 | 0.1 | Criação do documento | Gabriela Moraes |
 | 22/09/2018 | 0.2 | Adição da Introdução (Tópico 1) | Gabriela Moraes |
 | 23/09/2018 | 0.3 | Adição do tópico Produto (Tópico 2) | Guilherme Siqueira |
+| 23/09/2018 | 0.4 | Adição do requisitos funcionas 1,2,3,4 e 5 (Tópico 7) | Gabriela Moraes |
 
 ## Sumário
 
@@ -133,7 +134,21 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 <p align="justify"></p>
 
 # 7. Requisitos Funcionais 
-<p align="justify"></p>
+### 1. Mostrar imagem do trocador de calor 
+<p align="justify">A aplicação deve permitir que o usuário visualize a imagem de um trocador de calor.</p>
+
+### 2. Mostrar temperaturas dos 4 sensores na imagem do trocador de calor
+<p align="justify">Na imagem do trocador de calor deve ser mostrado a posição dos 4 sensores e suas respectivas temperaturas.</p>
+
+### 3. Possuir um campo para visualização do histórico de temperaturas
+<p align="justify">A aplicação deve possuir uma tabela que armazene o histórico de temperaturas dos trocador de calor.</p>
+
+### 4. Mostrar status da troca de temperatura
+<p align="justify">A aplicação deve permitir que o usuário visualize o status da troca de calor. Nesse status será indicado ao usuário se a troca está ocorrendo de forma correta, caso a troca esteja fora do planejado o usuário será alertado.</p>
+
+### 5. Realizar simulações
+<p align="justify">A aplicação deverá realizar simulações de troca de temperatura.</p>
+
 
 ## 7.1. Requisitos de desempenho
 <p align="justify"></p>
