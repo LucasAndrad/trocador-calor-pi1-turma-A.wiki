@@ -5,7 +5,7 @@
 | 22/09/2018 | 0.1 | Criação do documento | Gabriela Moraes |
 | 22/09/2018 | 0.2 | Adição da Introdução (Tópico 1) | Gabriela Moraes |
 | 23/09/2018 | 0.3 | Adição do tópico Produto (Tópico 2) | Guilherme Siqueira |
-| 23/09/2018 | 0.4 | Adição do requisitos funcionais 1,2,3,4 e 5 (Tópico 7) | Gabriela Moraes |
+| 23/09/2018 | 0.4 | Adição dos requisitos funcionais 1,2,3,4 e 5 (Tópico 7) | Gabriela Moraes |
 
 ## Sumário
 
