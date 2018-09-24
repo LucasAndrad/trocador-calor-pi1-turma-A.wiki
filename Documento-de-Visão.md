@@ -21,40 +21,39 @@
 
 Tópico 3 - @marcos e @andre
 3. [Descrições da parte interessada e do usuário](#3-descrições-da-parte-interessada-e-do-usuário)      
-3.1. [Resumo da Parte Interessada](#32-resumo-da-parte-interessada)  
-3.2. [Resumo do Usuário](#33-resumo-do-usuário)  
-3.3. [Ambiente de usuário](#34-ambiente-de-usuário)  
-3.6. [Perfis das Partes Interessadas e Usuários](#35-perfis-das-partes-interessadas)  
+3.1. [Resumo da Parte Interessada](#31-resumo-da-parte-interessada)  
+3.2. [Resumo do Usuário](#32-resumo-do-usuário)  
+3.3. [Ambiente de usuário](#33-ambiente-de-usuário)  
+3.4. [Perfis das Partes Interessadas e Usuários](#34-perfis-das-partes-interessadas-e-usuários)  
   - Explicar o perfil das partes interessadas, e as necessidades de cada uma
-3.8. [Alternativas](#38-alternativas)
+3.5. [Alternativas](#35-alternativas)
 
 Tópico 4 - @Guilherme
 4. [Visão geral do produto](#4-visão-geral-do-produto)  
 4.1. [Perspectiva do Produto](#41-perspectiva-do-produto)  
   - Explicar sobre o produto (detalhadamente) e também explicar o que ele pode ou não fazer (de forma mais resumida)
-4.3. [Dependências](#43-suposições-e-dependências)
+4.2. [Dependências](#42-dependências)
   - O que o nosso produto de software vai precisar para funcionar
-4.5. [Licenciamento e Instalação](#45-licenciamento-e-instalação)
+4.3. [Licenciamento e Instalação](#43-licenciamento-e-instalação)
   - Ver depois
 
 @Andre
-6. [Restrições](#6-restrições)
+5. [Restrições](#5-restrições)
   - As limitações do software
 
-7. [Faixas de qualidade](#7-faixas-de-qualidade)
+6. [Faixas de qualidade](#6-faixas-de-qualidade)
   - Ver depois 
 
 @Lucas Lopes, @Gabriela
-9. [Requisitos funcionais](#9-requisitos-funcionais)  
+7. [Requisitos funcionais](#7-requisitos-funcionais)  
 
-9.2. [Requisitos de desempenho](#92-requisitos-de-desempenho) 
+7.1. [Requisitos de desempenho](#71-requisitos-de-desempenho) 
   - Ver depois
 
 @Lucas e @Henrique
-10. [Sobre a equipe](#10-sobre-a-equipe)
-10.1. [Membros](#101-membros)  
-10.2. [Organização](#101-organização)  
-11. [Referências](#11-referências)  
+8. [Sobre a equipe](#8-sobre-a-equipe)
+8.1. [Membros](#81-membros)  
+8.2. [Organização](#82-organização)  
 
 # 1. Introdução
 
@@ -100,28 +99,19 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 # 3. Descrições da parte interessada e do usuário
 <p align="justify"></p>
 
-## 3.1. Demográficos de Mercado
+## 3.1. Resumo da Parte Interessada
 <p align="justify"></p>
 
-## 3.2. Resumo da Parte Interessada
+## 3.2. Resumo do Usuário  
 <p align="justify"></p>
 
-## 3.3. Resumo do Usuário  
+## 3.3. Ambiente de usuário  
 <p align="justify"></p>
 
-## 3.4. Ambiente de usuário  
+## 3.4. Perfis das Partes Interessadas e Usuários
 <p align="justify"></p>
 
-## 3.5. Perfis das Partes Interessadas
-<p align="justify"></p>
-
-## 3.6. Perfis dos usuários    
-<p align="justify"></p>
-
-## 3.7. Principais Necessidades da Parte Interessada ou do Usuário  
-<p align="justify"></p>
-
-## 3.8. Alternativas e Concorrência
+## 3.5. Alternativas
 <p align="justify"></p>
 
 # 4. Visão geral do produto 
@@ -130,89 +120,29 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 ## 4.1. Perspectiva do Produto
 <p align="justify"></p>
 
-## 4.2. Resumo das Capacidades
+## 4.2. Dependências
 <p align="justify"></p>
 
-## 4.3. Suposições e Dependências
+## 4.3. Licenciamento e Instalação
 <p align="justify"></p>
 
-## 4.4. Custo e Precificação 
+# 5. Restrições
 <p align="justify"></p>
 
-## 4.5. Licenciamento e Instalação
+# 6. Faixas de qualidade 
 <p align="justify"></p>
 
-# 5. Recursos do produto
+# 7. Requisitos Funcionais 
 <p align="justify"></p>
 
-## 5.1. Recurso 1
+## 7.1. Requisitos de desempenho
 <p align="justify"></p>
 
-## 5.2. Recurso 2 
+# 8. Sobre a equipe
 <p align="justify"></p>
 
-# 6. Restrições
+## 8.1. Membros
 <p align="justify"></p>
 
-# 7. Faixas de qualidade 
-<p align="justify"></p>
-
-# 8. Procedência e Prioridade
-<p align="justify"></p>
-
-# 9. Outros requisitos do produto
-<p align="justify"></p>
-
-## 9.1. Padrões Aplicáveis
-<p align="justify"></p>
-
-## 9.2. Requisitos do sistema
-<p align="justify"></p>
-
-## 9.3. Requisitos de desempenho
-<p align="justify"></p>
-
-## 9.4. Requisitos Ambientais
-<p align="justify"></p>
-
-# 10. Requisitos de Documentação
-<p align="justify"></p>
-
-## 10.1. Notas sobre a liberação, arquivo Leia-me
-<p align="justify"></p>
-
-## 10.2. Ajuda Online
-<p align="justify"></p>
-
-## 10.3. Guias de Instalação
-<p align="justify"></p>
-
-## 10.4. Rótulo e Embalagem
-<p align="justify"></p>
-
-# 11. Apêndice 1 - Atributos do Recurso 
-<p align="justify"></p>
-
-## 11.1. Status 
-<p align="justify"></p>
-
-## 11.2. Benefício
-<p align="justify"></p>
-
-## 11.3. Esforço
-<p align="justify"></p>
-
-## 11.4. Risco
-<p align="justify"></p>
-
-## 11.5. Estabilidade
-<p align="justify"></p>
-
-## 11.6. Liberação de destino
-<p align="justify"></p>
-
-## 11.7. Designado Para
-<p align="justify"></p>
-
-## 11.8. Motivo
+## 8.2. Organização
 <p align="justify"></p>
