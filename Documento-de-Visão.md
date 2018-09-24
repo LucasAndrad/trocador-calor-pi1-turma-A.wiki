@@ -18,46 +18,43 @@
 2.1. [Contexto](#21-contexto)  
 2.2. [Instrução do problema](#22-instrução-do-problema)  
 2.3. [Instrução de Posição do Produto](#23-instrução-de-posição-do-produto)  
-3. [Descrições da parte interessada e do usuário](#3-descrições-da-parte-interessada-e-do-usuário)    
-3.1. [Demográficos de Mercado](#31-demográficos-de-mercado)  
-3.2. [Resumo da Parte Interessada](#32-resumo-da-parte-interessada)  
-3.3. [Resumo do Usuário](#33-resumo-do-usuário)  
-3.4. [Ambiente de usuário](#34-ambiente-de-usuário)  
-3.5. [Perfis das Partes Interessadas](#35-perfis-das-partes-interessadas)  
-3.6. [Perfis dos usuários](#36-perfis-dos-usuários)    
-3.7. [Principais Necessidades da Parte Interessada ou do Usuário](#37-principais-necessidades-da-parte-interessada-ou-do-usuário)  
-3.8. [Alternativas e Concorrência](#38-alternativas-e-concorrência)  
+
+Tópico 3 - @marcos e @andre
+3. [Descrições da parte interessada e do usuário](#3-descrições-da-parte-interessada-e-do-usuário)      
+3.1. [Resumo da Parte Interessada](#32-resumo-da-parte-interessada)  
+3.2. [Resumo do Usuário](#33-resumo-do-usuário)  
+3.3. [Ambiente de usuário](#34-ambiente-de-usuário)  
+3.6. [Perfis das Partes Interessadas e Usuários](#35-perfis-das-partes-interessadas)  
+  - Explicar o perfil das partes interessadas, e as necessidades de cada uma
+3.8. [Alternativas](#38-alternativas)
+
+Tópico 4 - @Guilherme
 4. [Visão geral do produto](#4-visão-geral-do-produto)  
 4.1. [Perspectiva do Produto](#41-perspectiva-do-produto)  
-4.2. [Resumo das Capacidades](#42-resumo-das-capacidades)  
-4.3. [Suposições e Dependências](#43-suposições-e-dependências)  
-4.4. [Custo e Precificação](#44-custo-e-precificação)  
-4.5. [Licenciamento e Instalação](#45-licenciamento-e-instalação)  
-5. [Recursos do produto](#5-recursos-do-produto)  
-5.1. [Recurso 1](#51-recurso-1)  
-5.2. [Recurso 2](#52-recurso-2)   
-6. [Restrições](#6-restrições)  
-7. [Faixas de qualidade](#7-faixas-de-qualidade)  
-8. [Procedência e Prioridade](#8-procedência-e-prioridade)  
-9. [Outros requisitos do produto](#9-outros-requisitos-do-produto)  
-9.1. [Padrões Aplicáveis](#91-padrões-aplicáveis)  
-9.2. [Requisitos do sistema](#92-requisitos-do-sistema)  
-9.3. [Requisitos de desempenho](#93-requisitos-de-desempenho)  
-9.4. [Requisitos Ambientais](#94-requisitos-ambientais)  
-10. [Requisitos de Documentação](#10-requisitos-de-documentação)  
-10.1. [Notas sobre a liberação, arquivo Leia-me](#101-notas-sobre-a-liberação)  
-10.2. [Ajuda Online](#102-ajuda-online)  
-10.3. [Guias de Instalação](#103-guias-de-instalação)  
-10.4. [Rótulo e Embalagem](#104-rótulo-e-embalagem)
-11. [Apêndice 1 - Atributos do Recurso](#11-apêndice-1-atributos-do-recurso)  
-11.1. [Status](#111-status)  
-11.2. [Benefício](#112-benefício)  
-11.3. [Esforço](#113-esforço)  
-11.4. [Risco](#114-risco)  
-11.5. [Estabilidade](#115-estabilidade)  
-11.6. [Liberação de destino](#116-liberação-de-destino)  
-11.7. [Designado Para](#117-designado-para)  
-11.8. [Motivo](#118-motivo)  
+  - Explicar sobre o produto (detalhadamente) e também explicar o que ele pode ou não fazer (de forma mais resumida)
+4.3. [Dependências](#43-suposições-e-dependências)
+  - O que o nosso produto de software vai precisar para funcionar
+4.5. [Licenciamento e Instalação](#45-licenciamento-e-instalação)
+  - Ver depois
+
+@Andre
+6. [Restrições](#6-restrições)
+  - As limitações do software
+
+7. [Faixas de qualidade](#7-faixas-de-qualidade)
+  - Ver depois 
+
+@Lucas Lopes, @Gabriela
+9. [Requisitos funcionais](#9-requisitos-funcionais)  
+
+9.2. [Requisitos de desempenho](#92-requisitos-de-desempenho) 
+  - Ver depois
+
+@Lucas e @Henrique
+10. [Sobre a equipe](#10-sobre-a-equipe)
+10.1. [Membros](#101-membros)  
+10.2. [Organização](#101-organização)  
+11. [Referências](#11-referências)  
 
 # 1. Introdução
 
