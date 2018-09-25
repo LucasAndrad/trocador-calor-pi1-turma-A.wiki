@@ -149,6 +149,9 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 ### 5. Realizar simulações
 <p align="justify">A aplicação deverá realizar simulações de troca de temperatura.</p>
 
+### 6. Realizar atualizações
+<p align="justify">A Aplicação deverá realizar atualizações da temperatura em um curto intervalo de tempo.</p>
+
 
 ## 7.1. Requisitos de desempenho
 <p align="justify"></p>
