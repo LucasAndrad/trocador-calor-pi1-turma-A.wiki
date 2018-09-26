@@ -6,7 +6,8 @@
 | 22/09/2018 | 0.2 | Adição da Introdução (Tópico 1) | Gabriela Moraes |
 | 23/09/2018 | 0.3 | Adição do tópico Produto (Tópico 2) | Guilherme Siqueira |
 | 23/09/2018 | 0.4 | Adição dos requisitos funcionais 1,2,3,4 e 5 (Tópico 7) | Gabriela Moraes |
-| 26/09/2018 | 0.5 | Adição das Restrições (Tópico 5) | Andre Lucas |
+| 26/09/2018 | 0.5 | Adição das Restrições (Tópico 5) | Andre Pinto |
+| 26/09/2018 | 0.6 | Adição das Descrições da parte interessada e do usuário (Tópico 3) | Andre Pinto e Marcos Tavares |
 
 ## Sumário
 
@@ -21,13 +22,13 @@
 2.2. [Instrução do problema](#22-instrução-do-problema)  
 2.3. [Instrução de Posição do Produto](#23-instrução-de-posição-do-produto)  
 
-Tópico 3 - @marcos e @andre
 3. [Descrições da parte interessada e do usuário](#3-descrições-da-parte-interessada-e-do-usuário)      
 3.1. [Resumo da Parte Interessada](#31-resumo-da-parte-interessada)  
 3.2. [Resumo do Usuário](#32-resumo-do-usuário)  
 3.3. [Ambiente de usuário](#33-ambiente-de-usuário)  
 3.4. [Perfis das Partes Interessadas e Usuários](#34-perfis-das-partes-interessadas-e-usuários)  
-  - Explicar o perfil das partes interessadas, e as necessidades de cada uma
+3.4.1. [Equipe de Desenvolvimento](#341-equipe-de-desenvolvimento)  
+3.4.2. [Perfil do Cliente](#342-perfil-do-cliente)  
 3.5. [Alternativas](#35-alternativas)
 
 Tópico 4 - @Guilherme
@@ -100,22 +101,115 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 <p align="justify"></p>
 
 # 3. Descrições da parte interessada e do usuário
-<p align="justify"></p>
 
 ## 3.1. Resumo da Parte Interessada
-<p align="justify"></p>
+<table>
+  <tr>
+    <th>Grupo</th>
+    <th>Descrição</th>
+    <th>Responsabilidade</th>
+  </tr>
+  <tr>
+    <td>Equipe de Desenvolvimento</td>
+    <td>Estudantes da disciplina de PI1, UnB-FGA</td>
+    <td>Documentar, desenvolver, testar e implementar a aplicação</td>
+  </tr>
+  <tr>
+    <td>Professor</td>
+    <td>Professor da UnB-FGA, responsável pela turma de PI1</td>
+    <td>Orientar e avaliar os trabalhos realizados pela equipe de PI1</td>
+  </tr>
+  <tr>
+    <td>Cliente</td>
+    <td>Utilizadores do produto</td>
+    <td>Levantar os requisitos do software</td>
+  </tr>
+</table>
 
 ## 3.2. Resumo do Usuário  
-<p align="justify"></p>
+<table>
+  <tr>
+    <th>Nome</th>
+    <th>Descrição</th>
+    <th>Parte Interessada</th>
+  </tr>
+  <tr>
+    <td>Usufruidor</td>
+    <td>Pessoas interessadas em utilizar o trocador de calor</td>
+    <td>Cliente</td>
+  </tr>
+</table>
 
 ## 3.3. Ambiente de usuário  
-<p align="justify"></p>
+<p align="justify">O sistema será uma aplicação que rodará em ambiente próprio.</p>
 
 ## 3.4. Perfis das Partes Interessadas e Usuários
-<p align="justify"></p>
+### 3.4.1. Equipe de Desenvolvimento
+<table>
+  <tr>
+    <th>Representantes</th>
+    <th>André Pinto, Marcos Tavares, Lucas Lopes, Henrique Martins, Lucas Andrade, Guilherme Siqueira, Gabriela</th>
+  </tr>
+  <tr>
+    <td>Descrição</td>
+    <td>Desenvolvedores</td>
+  </tr>
+  <tr>
+    <td>Tipo</td>
+    <td>Estudantes da FGA da disciplina de PI1</td>
+  </tr>
+  <tr>
+    <td>Responsabilidade</td>
+    <td>Desenvolvimento, documentação, implementação e Testes do software</td>
+  </tr>
+  <tr>
+    <td>Critérios de Sucesso</td>
+    <td>Concluir devidamente o software</td>
+  </tr>
+  <tr>
+    <td>Envolvimento</td>
+    <td>Alto</td>
+  </tr>
+  <tr>
+    <td>Problemas/Comentários</td>
+    <td>Inexperiência em relação às linguagens, metodologias e paradigmas que serão aplicadas ao projeto</td>
+  </tr>
+</table>
+
+### 3.4.2. Perfil do Cliente
+<table>
+  <tr>
+    <th>Representante(s):</th>
+    <th>Usuários do trocador de calor</th>
+  </tr>
+  <tr>
+    <td>Descrição:</td>
+    <td>Pessoas que estão ou irão utilizar o trocador de calor</td>
+  </tr>
+  <tr>
+    <td>Tipo:</td>
+    <td>Usuário</td>
+  </tr>
+  <tr>
+    <td>Responsabilidades:</td>
+    <td>Prover opinião aos desenvolvedores do software</td>
+  </tr>
+  <tr>
+    <td>Críterios de sucesso:</td>
+    <td>Conseguir utilizar o software com facilidade</td>
+  </tr>
+  <tr>
+    <td>Envolvimentos:</td>
+    <td>Alto</td>
+  </tr>
+  <tr>
+    <td>Comentarios:</td>
+    <td>-</td>
+  </tr>
+</table>
 
 ## 3.5. Alternativas
-<p align="justify"></p>
+<p align="justify">O trocador de calor será feito do zero e o software irá se adequar a ele, não existindo concorrência no mercado em relação ao software.</p>
 
 # 4. Visão geral do produto 
 <p align="justify"></p>
