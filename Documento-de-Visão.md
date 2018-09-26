@@ -6,6 +6,7 @@
 | 22/09/2018 | 0.2 | Adição da Introdução (Tópico 1) | Gabriela Moraes |
 | 23/09/2018 | 0.3 | Adição do tópico Produto (Tópico 2) | Guilherme Siqueira |
 | 23/09/2018 | 0.4 | Adição dos requisitos funcionais 1,2,3,4 e 5 (Tópico 7) | Gabriela Moraes |
+| 26/09/2018 | 0.5 | Adição das Restrições (Tópico 5) | Andre Lucas |
 
 ## Sumário
 
@@ -38,9 +39,10 @@ Tópico 4 - @Guilherme
 4.3. [Licenciamento e Instalação](#43-licenciamento-e-instalação)
   - Ver depois
 
-@Andre
-5. [Restrições](#5-restrições)
-  - As limitações do software
+5. [Restrições](#5-restrições)  
+5.1. [Restrições de Design](#51-restrições-de-design)  
+5.2. [Restrições de Implementação](#52-restrições-de-implementação)  
+5.3. [Restrições de Uso](#53-restrições-de-uso)  
 
 6. [Faixas de qualidade](#6-faixas-de-qualidade)
   - Ver depois 
@@ -128,7 +130,15 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 <p align="justify"></p>
 
 # 5. Restrições
-<p align="justify"></p>
+
+## 5.1. Restrições de Design
+<p align="justify">A aplicação precisa ser atrativa aos usuários e ao mesmo tempo de fácil uso.</p>
+
+## 5.2. Restrições de Implementação
+<p align="justify">A aplicação será desenvolvida utilizando o framework Electron, utilizando HTML, CSS e JavaScript. O sistema deverá ser desenvolvido para funcionar junto a um trocador de calor feito pela equipe de PI, recebendo os dados de sensores para uso dentro do software.</p>
+
+## 5.3. Restrições de Uso
+<p align="justify">Para o uso do sistema é necessário que o usuário esteja com o computador se comunicando com o trocador de calor via USB.</p>
 
 # 6. Faixas de qualidade 
 <p align="justify"></p>
