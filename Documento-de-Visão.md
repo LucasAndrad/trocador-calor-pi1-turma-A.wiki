@@ -8,7 +8,7 @@
 | 23/09/2018 | 0.4 | Adição dos requisitos funcionais 1,2,3,4 e 5 (Tópico 7) | Gabriela Moraes |
 | 26/09/2018 | 0.5 | Adição das Restrições (Tópico 5) | Andre Pinto |
 | 26/09/2018 | 0.6 | Adição das Descrições da parte interessada e do usuário (Tópico 3) | Andre Pinto e Marcos Tavares |
-
+| 26/09/2018 | 0.7 | Adição da Visão Geral do Produto (Tópico 4) | Guilherme Siqueira |
 ## Sumário
 
 1. [Introdução](#1-introdução)  
@@ -215,10 +215,20 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 <p align="justify"></p>
 
 ## 4.1. Perspectiva do Produto
-<p align="justify"></p>
+<p align="justify">
+Esse sistema tem como objetivo informar na tela do computador a variação de temperatura que o Trocador de Calor alcançou no seu funcionamento. O sistema em questão consome os dados enviados pelos sensores eletrônicos que estão alocados no Trocador de Calor, esses dados são enviados dos sensores para um arduíno que se comunicará com o software. 
+</p>
+<p align="justify">
+Este software possuirá informações sobre a temperatura enviada pelos sensores, um gráfico contendo a variação de temperatura pelo tempo e o histórico das temperaturas registradas pelos sensores.
+</p>
+<p align="justify">
+O software foi implementado para melhor visualização destes dados coletados pelos sensores, podendo ser utilizados para analisar o funcionamento do Trocador de Calor por um período de tempo, vendo se o produto é eficiente ou não.
+</p>
 
 ## 4.2. Dependências
-<p align="justify"></p>
+- Computador com Windows, Linux ou MacOS;
+- Possuir arduíno com comunicação USB com o computador;
+- Possuir sensores dentro do Trocador de Calor para envio dos dados de temperatura.
 
 ## 4.3. Licenciamento e Instalação
 <p align="justify"></p>
