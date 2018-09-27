@@ -9,6 +9,7 @@
 | 26/09/2018 | 0.5 | Adição das Restrições (Tópico 5) | Andre Pinto |
 | 26/09/2018 | 0.6 | Adição das Descrições da parte interessada e do usuário (Tópico 3) | Andre Pinto e Marcos Tavares |
 | 26/09/2018 | 0.7 | Adição da Visão Geral do Produto (Tópico 4) | Guilherme Siqueira |
+| 27/09/2018 | 0.8 | Adição do tópico 8 (Sobre a equipe) | Henrique Martins |
 ## Sumário
 
 1. [Introdução](#1-introdução)  
@@ -275,6 +276,14 @@ O software foi implementado para melhor visualização destes dados coletados pe
 
 ## 8.1. Membros
 <p align="justify"></p>
+ 
+ - André Pinto
+ - Gabriela Moraes
+ - Guilherme Siqueira
+ - Henrique Martins
+ - Marcos Gabriel
+ - Lucas Andrade
+ - Lucas Lopes
 
 ## 8.2. Organização
 <p align="justify"></p>
