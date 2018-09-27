@@ -286,4 +286,19 @@ O software foi implementado para melhor visualização destes dados coletados pe
  - Lucas Lopes
 
 ## 8.2. Organização
-<p align="justify"></p>
+<p align="justify">A equipe optou por se organizar com base nos princípios da metodologia Ágil e também usando alguns elementos do Scrum para ajudar na elaboração das atividades e nas definições dos prazos de entrega.</p>
+
+### 8.2.1 Metodologia Ágil
+Entre os princípios do Agile que a equipe buscou usar estão:
+ - O software funcionando mais do que uma documentação completa e abrangente
+   - O foco da equipe está mais voltado para o desenvolvimento do sistema, por esse motivo teremos pouca documentação, apenas o essencial.
+ - A colaboração com e dos clientes mais do que as negociações de contratos
+   - A equipe busca sempre validar as ideias e o trabalho com as principais partes interessadas (gerentes e professor). Após a entrega de um produto ou de uma ideia, o trabalho é validado pelas partes interessadas.
+ - Cooperação diária entre pessoas que entendem do "negócio" e desenvolvedores
+   - Não existe a necessidade de uma cooperação diária (todo dia, sete dias por semana), a cooperação entre gerentes e desenvolvedores acontece na segunda e quarta, durante a aula, terça e quinta (reunião pressencial ou online) e aos domingos, para validação do trabalho feito ao longa da semana anterior.
+ - Aceitar mudanças de requisitos, mesmo no fim do desenvolvimento
+   - Ao validar o trabalho feito com os gestores e com o professor a equipe está aberta a mudanças dentro do escopo e dos prazos de entrega.
+ - A maneira mais eficaz e eficiente de transmitir informações é por conversas frente a frente
+   - A equipe realiza pelo menos duas reuniões pressenciais ao longo da semana e algumas online devido ao tempo de duração da reunião (as vezes de 10 a 20 minutos).
+ - Em intervalos regulares, o time reflete sobre como se tornar mais efetivo e, então, se ajustam e otimizam seu comportamento de acordo
+   - A reunião de entrega (sprint review) é realizada aos domingos, e após apresentar e validar todo o trabalho feito o time procura buscar melhores no processo e no desenvolvimento do produto, qualquer sugestão é valida. Assim todos tem a liberdade de opinar e sugerir melhorias a respeito da organização da equipe como um todo.
