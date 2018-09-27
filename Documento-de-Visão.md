@@ -296,15 +296,15 @@ Entre os princípios do Agile que a equipe buscou usar estão:
 ### 8.2.2 Scrum
 <p align="justify">Entre os elementos do scrum a equipe buscou usar:</p>
 
-<p align="justify">**Sprints**: com sprints de uma semana e equipe consegue dividir melhor as atividades e também ter um feedback mais rápido após a entrega de alguma documentação ou funcionalidade do software.</p>
+**Sprints**<p align="justify">Com sprints de uma semana e equipe consegue dividir melhor as atividades e também ter um feedback mais rápido após a entrega de alguma documentação ou funcionalidade do software.</p>
 
-<p align="justify">**Daily**: a equipe não realiza reuniões diárias todos os 7 dias por semana, os encontros acontecem segunda e quarta de forma pressencial no horário da aula e terça e quinta online (via hangout's). Durante uma daily cada membro da equipe fala o que fez desde o último encontro, o que vai fazer até o próximo encontro e quais as dificuldades que teve durante suas atividades. Isso ajuda o Scrum Master a resolver problemas dentro da equipe, e/ou ajudar que enfrente alguma dificuldade técnica.</p>
+**Daily**<p align="justify">A equipe não realiza reuniões diárias todos os 7 dias por semana, os encontros acontecem segunda e quarta de forma pressencial no horário da aula e terça e quinta online (via hangout's). Durante uma daily cada membro da equipe fala o que fez desde o último encontro, o que vai fazer até o próximo encontro e quais as dificuldades que teve durante suas atividades. Isso ajuda o Scrum Master a resolver problemas dentro da equipe, e/ou ajudar que enfrente alguma dificuldade técnica.</p>
 
-<p align="justify">**Sprint Planning**: todo domingo acontece o Sprint Planning da equipe, no qual as atividades são discutidades e dividades entre os desenvolvedores e o Scrum Master. Ao final do encontro cada membro da equipe sabe qual é a sua responsabilidade ao longo da próxima sprint.</p>
+**Sprint Planning** <p align="justify"> Todo domingo acontece o Sprint Planning da equipe, no qual as atividades são discutidades e dividades entre os desenvolvedores e o Scrum Master. Ao final do encontro cada membro da equipe sabe qual é a sua responsabilidade ao longo da próxima sprint.</p>
 
-<p align="justify">**Sprint Review**: também aos domingos acontece o Sprint Review, nesse encontro cada membro da equipe mostra o seu trabalho, que é revisado por todos os demais membros, que devem elogiar, criticar e ,caso seja necessário, sugerir melhorias no que foi entregue. Ao final desse encontro todos os membros da equipe receberam um feedback construtivo a respeido de suas atividades da Sprint.</p>
+**Sprint Review**:<p align="justify">Também aos domingos acontece o Sprint Review, nesse encontro cada membro da equipe mostra o seu trabalho, que é revisado por todos os demais membros, que devem elogiar, criticar e ,caso seja necessário, sugerir melhorias no que foi entregue. Ao final desse encontro todos os membros da equipe receberam um feedback construtivo a respeido de suas atividades da Sprint.</p>
 
-<p align="justify">**Papéis**: cada membro do time possui um papel (não necessáriamente único), cada papel possui suas responsabilidades e de acordo com a necessidade da sprint, papéis iguais podem ter responsabilidades diferentes. </p>
+**Papéis**<p align="justify">Cada membro do time possui um papel (não necessáriamente único), cada papel possui suas responsabilidades e de acordo com a necessidade da sprint, papéis iguais podem ter responsabilidades diferentes. </p>
 
 # 9. Referências
 
