@@ -10,6 +10,7 @@
 | 26/09/2018 | 0.6 | Adição das Descrições da parte interessada e do usuário (Tópico 3) | Andre Pinto e Marcos Tavares |
 | 26/09/2018 | 0.7 | Adição da Visão Geral do Produto (Tópico 4) | Guilherme Siqueira |
 | 27/09/2018 | 0.8 | Adição do tópico Sobre a equipe (Tópico 8) | Henrique Martins |
+| 27/09/2018 | 0.9 | Adição do tópico organização e Ágil (8.2 e 8.2.1) | Lucas Andrade |
 ## Sumário
 
 1. [Introdução](#1-introdução)  
@@ -60,7 +61,9 @@ Tópico 4 - @Guilherme
 8.1. [Membros](#81-membros)  
 8.2. [Organização](#82-organização)  
 
+9. [Referências](#9-referências)
 # 1. Introdução
+
 
 ## 1.1. Propósito
 <p align="justify">Este documento de visão tem como propósito detalhar diversos aspectos envolvidos no desenvolvimento da parte de software do projeto e construção de um trocador de calor para a disciplina de Projeto Integrador(PI). </p>
@@ -302,3 +305,7 @@ Entre os princípios do Agile que a equipe buscou usar estão:
    - A equipe realiza pelo menos duas reuniões pressenciais ao longo da semana e algumas online devido ao tempo de duração da reunião (as vezes de 10 a 20 minutos).
  - Em intervalos regulares, o time reflete sobre como se tornar mais efetivo e, então, se ajustam e otimizam seu comportamento de acordo
    - A reunião de entrega (sprint review) é realizada aos domingos, e após apresentar e validar todo o trabalho feito o time procura buscar melhores no processo e no desenvolvimento do produto, qualquer sugestão é valida. Assim todos tem a liberdade de opinar e sugerir melhorias a respeito da organização da equipe como um todo.
+
+# 9. Referências
+
+[Udacity - Metodologia Agile](https://br.udacity.com/blog/post/metodologia-scrum-agile)
