@@ -10,7 +10,7 @@
 | 26/09/2018 | 0.6 | Adição das Descrições da parte interessada e do usuário (Tópico 3) | Andre Pinto e Marcos Tavares |
 | 26/09/2018 | 0.7 | Adição da Visão Geral do Produto (Tópico 4) | Guilherme Siqueira |
 | 27/09/2018 | 0.8 | Adição do tópico Sobre a equipe (Tópico 8) | Henrique Martins |
-| 27/09/2018 | 0.9 | Adição do tópico organização e Ágil (8.2 e 8.2.1) | Lucas Andrade |
+| 27/09/2018 | 0.9 | Adição do tópico organização, Ágil e Scrum (8.2, 8.2.1 e 8.2.2) | Lucas Andrade |
 ## Sumário
 
 1. [Introdução](#1-introdução)  
@@ -23,7 +23,6 @@
 2.1. [Contexto](#21-contexto)  
 2.2. [Instrução do problema](#22-instrução-do-problema)  
 2.3. [Instrução de Posição do Produto](#23-instrução-de-posição-do-produto)  
-
 3. [Descrições da parte interessada e do usuário](#3-descrições-da-parte-interessada-e-do-usuário)      
 3.1. [Resumo da Parte Interessada](#31-resumo-da-parte-interessada)  
 3.2. [Resumo do Usuário](#32-resumo-do-usuário)  
@@ -32,36 +31,24 @@
 3.4.1. [Equipe de Desenvolvimento](#341-equipe-de-desenvolvimento)  
 3.4.2. [Perfil do Cliente](#342-perfil-do-cliente)  
 3.5. [Alternativas](#35-alternativas)
-
-Tópico 4 - @Guilherme
 4. [Visão geral do produto](#4-visão-geral-do-produto)  
 4.1. [Perspectiva do Produto](#41-perspectiva-do-produto)  
-  - Explicar sobre o produto (detalhadamente) e também explicar o que ele pode ou não fazer (de forma mais resumida)
 4.2. [Dependências](#42-dependências)
-  - O que o nosso produto de software vai precisar para funcionar
 4.3. [Licenciamento e Instalação](#43-licenciamento-e-instalação)
-  - Ver depois
-
 5. [Restrições](#5-restrições)  
 5.1. [Restrições de Design](#51-restrições-de-design)  
 5.2. [Restrições de Implementação](#52-restrições-de-implementação)  
 5.3. [Restrições de Uso](#53-restrições-de-uso)  
-
 6. [Faixas de qualidade](#6-faixas-de-qualidade)
-  - Ver depois 
-
-@Lucas Lopes, @Gabriela
 7. [Requisitos funcionais](#7-requisitos-funcionais)  
-
 7.1. [Requisitos de desempenho](#71-requisitos-de-desempenho) 
-  - Ver depois
-
-@Lucas e @Henrique
 8. [Sobre a equipe](#8-sobre-a-equipe)
-8.1. [Membros](#81-membros)  
-8.2. [Organização](#82-organização)  
-
+8.1. [Membros](#81-membros)
+8.2. [Organização](#82-organização)
+8.2.1. [Metodologia Ágil](#821-metodologia-ágil)
+8.2.2. [Scrum](#822-scrum)
 9. [Referências](#9-referências)
+
 # 1. Introdução
 
 
@@ -305,6 +292,19 @@ Entre os princípios do Agile que a equipe buscou usar estão:
    - A equipe realiza pelo menos duas reuniões pressenciais ao longo da semana e algumas online devido ao tempo de duração da reunião (as vezes de 10 a 20 minutos).
  - Em intervalos regulares, o time reflete sobre como se tornar mais efetivo e, então, se ajustam e otimizam seu comportamento de acordo
    - A reunião de entrega (sprint review) é realizada aos domingos, e após apresentar e validar todo o trabalho feito o time procura buscar melhores no processo e no desenvolvimento do produto, qualquer sugestão é valida. Assim todos tem a liberdade de opinar e sugerir melhorias a respeito da organização da equipe como um todo.
+
+### 8.2.2 Scrum
+<p align="justify">Entre os elementos do scrum a equipe buscou usar:
+
+**Sprints**: com sprints de uma semana e equipe consegue dividir melhor as atividades e também ter um feedback mais rápido após a entrega de alguma documentação ou funcionalidade do software.
+
+**Daily**: a equipe não realiza reuniões diárias todos os 7 dias por semana, os encontros acontecem segunda e quarta de forma pressencial no horário da aula e terça e quinta online (via hangout's). Durante uma daily cada membro da equipe fala o que fez desde o último encontro, o que vai fazer até o próximo encontro e quais as dificuldades que teve durante suas atividades. Isso ajuda o Scrum Master a resolver problemas dentro da equipe, e/ou ajudar que enfrente alguma dificuldade técnica.
+
+**Sprint Planning**: todo domingo acontece o Sprint Planning da equipe, no qual as atividades são discutidades e dividades entre os desenvolvedores e o Scrum Master. Ao final do encontro cada membro da equipe sabe qual é a sua responsabilidade ao longo da próxima sprint.
+
+**Sprint Review**: também aos domingos acontece o Sprint Review, nesse encontro cada membro da equipe mostra o seu trabalho, que é revisado por todos os demais membros, que devem elogiar, criticar e ,caso seja necessário, sugerir melhorias no que foi entregue. Ao final desse encontro todos os membros da equipe receberam um feedback construtivo a respeido de suas atividades da Sprint.
+
+**Papéis**: cada membro do time possui um papel (não necessáriamente único), cada papel possui suas responsabilidades e de acordo com a necessidade da sprint, papéis iguais podem ter responsabilidades diferentes. 
 
 # 9. Referências
 
