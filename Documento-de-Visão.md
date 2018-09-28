@@ -11,6 +11,7 @@
 | 26/09/2018 | 0.7 | Adição da Visão Geral do Produto (Tópico 4) | Guilherme Siqueira |
 | 27/09/2018 | 0.8 | Adição do tópico Sobre a equipe (Tópico 8) | Henrique Martins |
 | 27/09/2018 | 0.9 | Adição do tópico organização, Ágil e Scrum (8.2, 8.2.1 e 8.2.2) | Lucas Andrade |
+| 27/09/2018 | 0.9.1 | Correção do tópico Sobre a equipe (Tópico 8) | Henrique Martins |
 ## Sumário
 
 1. [Introdução](#1-introdução)  
@@ -267,13 +268,20 @@ O software foi implementado para melhor visualização destes dados coletados pe
 ## 8.1. Membros
 <p align="justify"></p>
  
- - André Pinto
- - Gabriela Moraes
- - Guilherme Siqueira
- - Henrique Martins
- - Marcos Gabriel
- - Lucas Andrade
- - Lucas Lopes
+ - Scrum Master :
+   - O Scrum Master procura assegurar que a equipe respeite e siga os valores e as práticas do Scrum. Além disso, ele protege a equipe assegurando que ela não se comprometa excessivamente com relação àquilo que é capaz de realizar durante um Sprint.
+ - Scrum Member : 
+   - O Scrum Team é a equipe de desenvolvimento, formada pelos Scrum Members. Nela, não existe necessariamente uma divisão funcional através de papéis tradicionais, tais como programador, designer, analista de testes ou arquiteto. Todos no projeto trabalham juntos para completar o conjunto de trabalho com o qual se comprometeram conjuntamente para um Sprint.
+
+| Nome | Papel |
+|:--:|:--:|
+| André Pinto | Scrum Member |
+| Gabriela Moraes | Scrum Member |
+| Guilherme Siqueira | Scrum Member |
+| Henrique Martins | Scrum Member |
+| Marcos Gabriel | Scrum Member |
+| Lucas Andrade | Scrum Master |
+| Lucas Lopes | Scrum Member |
 
 ## 8.2. Organização
 <p align="justify">A equipe optou por se organizar com base nos princípios da metodologia Ágil e também usando alguns elementos do Scrum para ajudar na elaboração das atividades e nas definições dos prazos de entrega.</p>
@@ -285,11 +293,11 @@ Entre os princípios do Agile que a equipe buscou usar estão:
  - A colaboração com e dos clientes mais do que as negociações de contratos
    - A equipe busca sempre validar as ideias e o trabalho com as principais partes interessadas (gerentes e professor). Após a entrega de um produto ou de uma ideia, o trabalho é validado pelas partes interessadas.
  - Cooperação diária entre pessoas que entendem do "negócio" e desenvolvedores
-   - Não existe a necessidade de uma cooperação diária (todo dia, sete dias por semana), a cooperação entre gerentes e desenvolvedores acontece na segunda e quarta, durante a aula, terça e quinta (reunião pressencial ou online) e aos domingos, para validação do trabalho feito ao longa da semana anterior.
+   - Não existe a necessidade de uma cooperação diária (todo dia, sete dias por semana), a cooperação entre gerentes e desenvolvedores acontece na segunda e quarta, durante a aula, terça e quinta (reunião presencial ou online) e aos domingos, para validação do trabalho feito ao longa da semana anterior.
  - Aceitar mudanças de requisitos, mesmo no fim do desenvolvimento
    - Ao validar o trabalho feito com os gestores e com o professor a equipe está aberta a mudanças dentro do escopo e dos prazos de entrega.
  - A maneira mais eficaz e eficiente de transmitir informações é por conversas frente a frente
-   - A equipe realiza pelo menos duas reuniões pressenciais ao longo da semana e algumas online devido ao tempo de duração da reunião (as vezes de 10 a 20 minutos).
+   - A equipe realiza pelo menos duas reuniões presenciais ao longo da semana e algumas online devido ao tempo de duração da reunião (as vezes de 10 a 20 minutos).
  - Em intervalos regulares, o time reflete sobre como se tornar mais efetivo e, então, se ajustam e otimizam seu comportamento de acordo
    - A reunião de entrega (sprint review) é realizada aos domingos, e após apresentar e validar todo o trabalho feito o time procura buscar melhores no processo e no desenvolvimento do produto, qualquer sugestão é valida. Assim todos tem a liberdade de opinar e sugerir melhorias a respeito da organização da equipe como um todo.
 
