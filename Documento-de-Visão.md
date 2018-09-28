@@ -317,3 +317,5 @@ Entre os princípios do Agile que a equipe buscou usar estão:
 # 9. Referências
 
 [Udacity - Metodologia Agile](https://br.udacity.com/blog/post/metodologia-scrum-agile)
+
+[DesenvolvimentoAgil](https://www.desenvolvimentoagil.com.br/scrum/)
