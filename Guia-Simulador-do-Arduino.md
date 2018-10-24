@@ -1,5 +1,8 @@
 # 1. EN-US:
+This is only for Linux users.
+
 This guide is intended to show step by step how to use the script to simulate the arrival of data via arduino.
+
 `PATH` is project location.
 ### Step 1:
 Open terminal.
@@ -22,7 +25,10 @@ in `PATH/app/components/sensorsData.js` change `{var path = '/dev/ttyACM0'}` to 
 All set.
 ***
 # 2. PT-BR:
+Somente para usuarios Linux.
+
 Este guia tem o intuito de mostrar passo a passo como usar o script para simular a chegada de dados via arduino.
+
 `CAMINHO` é o local do projeto.
 ### Passo 1:
 Abra o terminal.
