@@ -4,12 +4,14 @@
 |:--:|:--:|:--:|:--:|
 | 25/10/2018 | 0.1 | Criação do documento | Henrique Martins |
 | 25/10/2018 | 0.1.1 | Ajuste do Sumário | Henrique Martins |
+| 25/10/2018 | 0.2 | Adição do tópico "Introdução" (Tópico 1) | Henrique Martins |
 
 ## Sumário
 1. [Introdução](#1-introdução)  
 1.1. [Finalidade](#11-finalidade)  
 1.2. [Escopo](#12-escopo)  
-1.3. [Referências](#13-referências)
+1.3. [Definições, Acrônimos e Abreviações](#13-Definições-Acrônimos-e-Abreviações)  
+1.4. [Referências](#14-referências)
 2. [Representação da Arquitetura](#2-representação-da-arquitetura)
 3. [Metas e Restrições da Arquitetura](#3-Metas-e-Restrições-da-Arquitetura)
 4. [Visão de Casos de Uso](#4-Visão-de-Casos-de-Uso)
@@ -24,18 +26,22 @@
 
 ## 1.1. Finalidade
 
-Nesta fase do documento, o responsável deve apresentar de forma clara a objetividade do trabalho a ser documentado. De forma sucinta, descrever do que se trata o documento e quais assuntos serão abordados no mesmo.
+Este documento fornece uma visão arquitetural abrangente do sistema, usando diversas visões de arquitetura para representar diferentes aspectos do sistema. Seu objetivo é captar e transmitir as decisões arquiteturais significativas que foram feitas no sistema.
 
 ## 1.2. Escopo
 
-Inserir Escopo
+Este projeto tem como finalidade facilitar a visualização do usuário em relação à aspectos relacionados ao trocador de calor como a temperatura do líquido na entrada e na saída, simulações, históricos de temperatura, entre outros, por meio de uma aplicação desktop.
 
-## 1.3. Referências
+## 1.3 Definições, Acrônimos e Abreviações
+Algumas definições, acrônimos e abreviações são utilizadas neste projeto, como:
+- FGA:  Faculdade do Gama - Campus da Universidade de Brasília localizado no Gama.
+- PI:  Projeto Integrador
+- UnB:  Universidade de Brasília
 
-  1. Referencia 1
-  2. Referencia 2
-  3. Referencia 3
-  4. Referencia 4
+
+## 1.4. Referências
+
+ - [Artefato:  Documento de Arquitetura de Software](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_sadoc.htm)
 # 2. Representação da Arquitetura
 
  Inserir Representação da Arquitetura
