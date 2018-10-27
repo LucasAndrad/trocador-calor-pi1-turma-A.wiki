@@ -6,6 +6,7 @@
 | 25/10/2018 | 0.1.1 | Ajuste do Sumário | Henrique Martins |
 | 25/10/2018 | 0.2 | Adição do tópico "Introdução" (Tópico 1) | Henrique Martins |
 | 27/10/2018 | 0.3 | Adição do tópico "Tamanho e Desempenho" (Tópico 6) | Henrique Martins |
+| 27/10/2018 | 0.4 | Adição do tópico "Qualidade" (Tópico 7) | Henrique Martins |
 
 ## Sumário
 1. [Introdução](#1-introdução)  
@@ -72,4 +73,6 @@ O software conforme projetado suportará:
 
 # 7. Qualidade
 
-Inserir qualidade do software.
+O software suporta os seguintes requisitos de qualidade:
+ - Interface fácil de manusear
+ - Portável para diferentes arquiteturas
