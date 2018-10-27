@@ -7,6 +7,7 @@
 | 25/10/2018 | 0.2 | Adição do tópico "Introdução" (Tópico 1) | Henrique Martins |
 | 27/10/2018 | 0.3 | Adição do tópico "Tamanho e Desempenho" (Tópico 6) | Henrique Martins |
 | 27/10/2018 | 0.4 | Adição do tópico "Qualidade" (Tópico 7) | Henrique Martins |
+| 27/10/2018 | 0.5 | Adição do tópico "Metas e Restrições da Arquitetura" (Tópico 3) | Henrique Martins |
 
 ## Sumário
 1. [Introdução](#1-introdução)  
@@ -48,7 +49,10 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 
 # 3. Metas e Restrições da Arquitetura
 
- Inserir Metas e Restrições da Arquitetura
+ Existem alguns requisitos chave e restrições do sistema que têm um relacionamento significativo com a arquitetura. São eles:
+ - A tela inicial mostra as opções que o usuário tem.
+ - Os cálculos envolvendo os valores das temperaturas devem ser feitos de maneira certa
+ - O sistema não pode travar/encerrar caso algum dos sensores pare de funcionar
 
 # 4. Visão de Casos de Uso
 
