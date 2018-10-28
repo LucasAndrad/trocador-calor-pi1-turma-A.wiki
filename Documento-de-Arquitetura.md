@@ -9,6 +9,9 @@
 | 27/10/2018 | 0.4 | Adição do tópico "Qualidade" (Tópico 4) | Henrique Martins |
 | 27/10/2018 | 0.5 | Adição do tópico "Metas e Restrições da Arquitetura" (Tópico 2.1) | Henrique Martins |
 | 27/10/2018 | 0.5.1 | Ajuste do Sumário | Henrique Martins |
+| 27/10/2018 | 0.6 | Refatoração do tópico 2 |
+| 27/10/2018 | 0.7 | Refatoração do tópico 3 |
+| 27/10/2018 | 1.0 | Revisão geral do documento |
 
 ## Sumário
 1. [Introdução](#1-introdução)  
@@ -45,39 +48,35 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
  - [Artefato:  Documento de Arquitetura de Software](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_sadoc.htm)
  - [Diretriz: Documento de Arquitetura de Software](http://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/guidelines/software_architecture_document_F4C93435.html)
 # 2. Representação da Arquitetura
+A arquitetura do projeto segue as principais recomendações da documentação [oficial do Electron](https://electronjs.org/docs/tutorial/first-app), separando muito bem a aplicação com seus devidos [Main Process e Renderer Process](https://electronjs.org/docs/tutorial/application-architecture). O electron Js é divido em dois processos principais, o Main Process que é responsável por gerar e rodar o browser Chromium, ou seja ele cria a janela para o usuário, mostrando assim a primeira interface para o usuário. Além disso ele também executa o processos Node a medida que os Renderers Process precisam. Já o Renderer process é responsável por carregar o conteúdo que vai ser exibito para o usuário. 
 
- Este documento apresenta a arquitetura como duas visões: visão de casos de uso e visão lógica. Outras visões não existem neste documento.
+Todo projeto electron tem apenas um Main Process e N Renderer Process, conforme mostra a imagem abaixo:
+![Imagem sobre os process do Electron](https://cdn-images-1.medium.com/max/1600/0*M9S7_PeCVzX8L3wh.png)
 
-# 2.1. Metas e Restrições da Arquitetura
+A principal vantagem do electron como uma aplicação desktop cosntruida usando JS é a possibilidade do Main e dos Renderer process conseguirem executar processos que rodam apenas no Node, pois apesar de rodar em um browser (Chromium) ele não se comporta 100% como um, já que nos outros browsers interações com comadas de mais baixo nível do sistema não são possíveis.
 
- Existem alguns requisitos chave e restrições do sistema que têm um relacionamento significativo com a arquitetura. São eles:
- - A tela inicial mostra as opções que o usuário tem.
- - Os cálculos envolvendo os valores das temperaturas devem ser feitos de maneira certa
- - O sistema não pode travar/encerrar caso algum dos sensores pare de funcionar
+A imagem abaixo retrata como acontece o fluxo de interações entre as camadas do Electron Js
+![Fluxo de interações do Electron JS](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/7afc2036-8820-4a4f-8b9a-b9daa58138be/chromiumdiagram-large-opt.png)
 
-# 2.2. Visão de Casos de Uso
+Como podemos ver graças ao Main process conseguimos usar o Electron Js para interagir com o próprio sistema operacional. Sendo esse um recurso poderoso, que não é disponível nos browsers web.
 
-Esta visão é obrigatória. Esta fase, será responsável por apresentar os casos de uso ou cenários escolhidos para a validação da arquitetura apresentada. Casos de uso, backlog, requisitos de usuários ou qualquer outro nome que represente os itens relevantes para o funcionamento do sistema final, o intuito é exercitar e testar os principais aspectos de risco da arquitetura. Exemplo:
+O nosso projeto segue a seguinte estrutura arquitetural:
 
-| Caso de Uso | Motivo da Escolha |
-|:--:|:--:|
-| Caso de Uso 1 | Descrever o motivo e os itens que serão testados.|
-| Caso de Uso 2 | Descrever o motivo e os itens que serão testados.|
-| Caso de Uso 3 | Descrever o motivo e os itens que serão testados.|
+![trocador tree](https://i.imgur.com/C62Yl4S.png)
 
-# 2.3. Visão Lógica
+Components: temos os Renderer process
+* css: os estilos da nossa página html
+* images: as imagens usadas no sistema
+* mocks: os mocks necessários para testar o projeto
 
-Esta visão é obrigatória. A descrição da visão lógica da arquitetura. Descreve as classes mais importantes, sua organização em pacotes e subsistemas de serviço, e a organização desses subsistemas em camadas. Descreve também as realizações de caso de uso mais importantes como, por exemplo, os aspectos dinâmicos da arquitetura. Os diagramas de classe podem ser incluídos para ilustrar os relacionamentos entre as classes, os subsistemas, os pacotes e as camadas arquiteturalmente significativas.
+# 3. Metas e Restrições da Arquitetura
+A escolha dessa arquitetura se deve as necessidades básicas que o software precisa atender, que são: se comunicar com um arduino e exibir os dados na tela. Com o electron foi possível cobrir essas duas exigências. Além disso pelo fato de trabalhar com HTML, CSS e Javascript fica mais simples tanto para implementar as funcionalidades que vão rodar no "backend" da aplicação como preparar o layout para o usuário (frontend).
 
-# 3. Tamanho e Desempenho
-
-O software conforme projetado suportará:
- - 1 usuário, que será especificamente o usuário do trocador de calor.
- - Atualização de todas as temperaturas em menos de 1 segundo.
- - Atualização de gráficos no mesmo momento em que as temperaturas forem atualizadas.
+Outra vantagem do Electron Js é sua portabilidade, uma vez que o software possui uma versão de release é possível gerar pacotes de instação para os principais sistemas operacionais, Windowns, Mac Os e Linux.
 
 # 4. Qualidade
 
 O software suporta os seguintes requisitos de qualidade:
  - Interface fácil de manusear
  - Portável para diferentes arquiteturas
+ - Comunicação fácil com um arduino via porta USB 
