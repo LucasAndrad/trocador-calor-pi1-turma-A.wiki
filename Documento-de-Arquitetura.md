@@ -8,7 +8,7 @@
 | 27/10/2018 | 0.3 | Adição do tópico "Tamanho e Desempenho" (Tópico 3) | Henrique Martins |
 | 27/10/2018 | 0.4 | Adição do tópico "Qualidade" (Tópico 4) | Henrique Martins |
 | 27/10/2018 | 0.5 | Adição do tópico "Metas e Restrições da Arquitetura" (Tópico 2.1) | Henrique Martins |
-| 25/10/2018 | 0.5.1 | Ajuste do Sumário | Henrique Martins |
+| 27/10/2018 | 0.5.1 | Ajuste do Sumário | Henrique Martins |
 
 ## Sumário
 1. [Introdução](#1-introdução)  
