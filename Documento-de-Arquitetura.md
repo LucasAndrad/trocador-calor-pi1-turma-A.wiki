@@ -9,9 +9,9 @@
 | 27/10/2018 | 0.4 | Adição do tópico "Qualidade" (Tópico 4) | Henrique Martins |
 | 27/10/2018 | 0.5 | Adição do tópico "Metas e Restrições da Arquitetura" (Tópico 2.1) | Henrique Martins |
 | 27/10/2018 | 0.5.1 | Ajuste do Sumário | Henrique Martins |
-| 27/10/2018 | 0.6 | Refatoração do tópico 2 |
-| 27/10/2018 | 0.7 | Refatoração do tópico 3 |
-| 27/10/2018 | 1.0 | Revisão geral do documento |
+| 28/10/2018 | 0.6 | Refatoração do tópico 2 | Lucas Andrade |
+| 28/10/2018 | 0.7 | Refatoração do tópico 3 | Lucas Andrade |
+| 28/10/2018 | 1.0 | Revisão geral do documento | Lucas Andrade |
 
 ## Sumário
 1. [Introdução](#1-introdução)  
