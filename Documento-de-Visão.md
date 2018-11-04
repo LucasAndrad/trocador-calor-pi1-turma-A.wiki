@@ -12,6 +12,7 @@
 | 27/09/2018 | 0.8 | Adição do tópico Sobre a equipe (Tópico 8) | Henrique Martins |
 | 27/09/2018 | 0.9 | Adição do tópico organização, Ágil e Scrum (8.2, 8.2.1 e 8.2.2) | Lucas Andrade |
 | 27/09/2018 | 0.9.1 | Correção do tópico Sobre a equipe (Tópico 8) | Henrique Martins |
+| 04/11/2018 | 1.0 | Refatoração do tópico 3.5, criação do 4.3, correção do tópico 7 e do 8.2 | Lucas Andrade |
 ## Sumário
 
 1. [Introdução](#1-introdução)  
@@ -201,7 +202,10 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 </table>
 
 ## 3.5. Alternativas
-<p align="justify">O trocador de calor será feito do zero e o software irá se adequar a ele, não existindo concorrência no mercado em relação ao software.</p>
+<p align="justify">O trocador de calor será feito do zero, e por isso exige uma solução de software bem específica, para que o sistema consiga contemplar todos os requisitos solicitados pelo professor orientador. Sendo assim apesar de existir algumas soluções no mercado elas não conseguem atender com certa precisão todos os requisitos do sistema, algumas possuem menos funcionalidades do que o esperado, [examplo da na-tecnologia](https://www.natecnologia.com/cc-therm), e outros possuem muitas funcionalidades a mais do que o necessário, deixando a usabilidade do software confusa e complicada, [Hexact](http://refrigerationandairconditioning.danfoss.com.br/knowledge-center/software/hexact/#/). 
+
+Além disso software de terceiros são pagos, o que agregaria um custo maior ao produto do Trocador de Calor como um todo. E também não é 100% garantido que eles conseguiriam integrar com o resto do trocador.
+</p>
 
 # 4. Visão geral do produto 
 <p align="justify"></p>
@@ -223,7 +227,7 @@ O software foi implementado para melhor visualização destes dados coletados pe
 - Possuir sensores dentro do Trocador de Calor para envio dos dados de temperatura.
 
 ## 4.3. Licenciamento e Instalação
-<p align="justify"></p>
+<p align="justify">A licneça escolhida para esse software é a MIT, que é uma licença bem permissiva, que permite a utilização do nosso software por terceiros, para praticamente qualquer fim e sem muitas restrições. A equipe de software escolheu essa licença por dois motivos, primeiro: diversas tecnologias usadas na construção do software serem MIT, e segundo: caso um terceiro use o software e tenha qualquer tipo de problema os autores não podem ser responsabilizados por qualquer perda ou dano que o software tenha causado.</p>
 
 # 5. Restrições
 
@@ -243,24 +247,29 @@ O software foi implementado para melhor visualização destes dados coletados pe
 ### 1. Mostrar imagem do trocador de calor 
 <p align="justify">A aplicação deve permitir que o usuário visualize a imagem de um trocador de calor.</p>
 
-### 2. Mostrar temperaturas dos 4 sensores na imagem do trocador de calor
-<p align="justify">Na imagem do trocador de calor deve ser mostrado a posição dos 4 sensores e suas respectivas temperaturas.</p>
+### 2. Mostrar temperaturas dos 5 sensores na imagem do trocador de calor
+<p align="justify">Na imagem do trocador de calor deve ser mostrado a posição dos 5 sensores e suas respectivas temperaturas ou valor do fluxo de água (são dois tipos de sensores).</p>
 
 ### 3. Possuir um campo para visualização do histórico de temperaturas
-<p align="justify">A aplicação deve possuir uma tabela que armazene o histórico de temperaturas do trocador de calor.</p>
+<p align="justify">A aplicação deve possuir um gráfico que armazene o histórico de temperaturas do trocador de calor.</p>
 
 ### 4. Mostrar status da troca de temperatura
 <p align="justify">A aplicação deve permitir que o usuário visualize o status da troca de calor. Nesse status será indicado ao usuário se a troca está ocorrendo normalmente, caso a troca esteja fora do normal o usuário será alertado.</p>
 
 ### 5. Realizar simulações
-<p align="justify">A aplicação deverá realizar simulações de troca de temperatura.</p>
+<p align="justify">A aplicação deverá realizar simulações de troca de temperatura com base nas fórmulas disponibilizadas pela equipe de energia.</p>
 
 ### 6. Realizar atualizações
 <p align="justify">A Aplicação deverá realizar atualizações da temperatura em um curto intervalo de tempo.</p>
 
+### 7. Iniciar e pausar o trocador
+<p align="justify">A aplicação deve ter dois botões, um Start e um Stop, para iniciar o sistema do trocador e para parar o mesmo.</p>
 
-## 7.1. Requisitos de desempenho
-<p align="justify"></p>
+### 8. Mostrar o resultado do desempenho térmico e queda de pressão
+O software deve mostrar o resultado do desempenho térmico e a queda de pressão em tempo real para o usuário.
+
+### 9. O software deve exibir mensagens de erro
+O software deve exibir mensagens de erro quando não conseguir se conectar com o arduíno, fornecendo um feedback minimente informativo para o usuário.
 
 # 8. Sobre a equipe
 <p align="justify"></p>
@@ -270,18 +279,18 @@ O software foi implementado para melhor visualização destes dados coletados pe
  
  - Scrum Master :
    - O Scrum Master procura assegurar que a equipe respeite e siga os valores e as práticas do Scrum. Além disso, ele protege a equipe assegurando que ela não se comprometa excessivamente com relação àquilo que é capaz de realizar durante um Sprint.
- - Scrum Member : 
-   - O Scrum Team é a equipe de desenvolvimento, formada pelos Scrum Members. Nela, não existe necessariamente uma divisão funcional através de papéis tradicionais, tais como programador, designer, analista de testes ou arquiteto. Todos no projeto trabalham juntos para completar o conjunto de trabalho com o qual se comprometeram conjuntamente para um Sprint.
+ - Scrum Member (Desenvolvedor) : 
+   - O Scrum Team é a equipe de desenvolvimento, formada pelos Scrum Members ou Desenvolvedores. Nela, não existe necessariamente uma divisão funcional através de papéis tradicionais, tais como programador, designer, analista de testes ou arquiteto. Todos no projeto trabalham juntos para completar o conjunto de trabalho com o qual se comprometeram conjuntamente para um Sprint.
 
 | Nome | Papel |
 |:--:|:--:|
-| André Pinto | Scrum Member |
-| Gabriela Moraes | Scrum Member |
-| Guilherme Siqueira | Scrum Member |
-| Henrique Martins | Scrum Member |
-| Marcos Gabriel | Scrum Member |
-| Lucas Andrade | Scrum Master |
-| Lucas Lopes | Scrum Member |
+| André Pinto | Scrum Master e Scrum Member (Desenvolvedor) |
+| Gabriela Moraes | Scrum Member (Desenvolvedor) |
+| Guilherme Siqueira | Scrum Member (Desenvolvedor) |
+| Henrique Martins | Scrum Member (Desenvolvedor) |
+| Marcos Gabriel | Scrum Member (Desenvolvedor) |
+| Lucas Andrade | Scrum Master e Scrum Member (Desenvolvedor) |
+| Lucas Lopes | Scrum Member (Desenvolvedor) |
 
 ## 8.2. Organização
 <p align="justify">A equipe optou por se organizar com base nos princípios da metodologia Ágil e também usando alguns elementos do Scrum para ajudar na elaboração das atividades e nas definições dos prazos de entrega.</p>
@@ -319,3 +328,7 @@ Entre os princípios do Agile que a equipe buscou usar estão:
 [Udacity - Metodologia Agile](https://br.udacity.com/blog/post/metodologia-scrum-agile)
 
 [DesenvolvimentoAgil](https://www.desenvolvimentoagil.com.br/scrum/)
+
+[Sobre a licença MIT - wikipédia](https://pt.wikipedia.org/wiki/Licen%C3%A7a_MIT)
+
+[Sobre a licença MIT - Diego Brocanelli](http://www.diegobrocanelli.com.br/open-source/a-licenca-mit/)
