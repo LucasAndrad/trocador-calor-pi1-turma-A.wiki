@@ -43,12 +43,21 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 - UnB:  Universidade de Brasília
 
 # 2. Representação da Arquitetura
+## 2.1 Tecnologia escolhida
+O framework Electron JS foi escolhido por ser a ferramenta para construção de aplicações desktop que mais atendeu as necessidades da equipe de desenvolvimento de software. Entre as necessidades podemos listar:
+
+ - **Ser fácil de aprender**: como o Electron Js consegue construir aplicações desktop usando apenas HTML, CSS e JavaScript é possível criar funcionalidades com rapidez apenas com o conhecimento básico para web. Assim uma equipe não tem praticamente nenhuma experiência com o desenvolvimento de aplicativos desktop consegue aprender e desenvolver mais rápido com o Electron Js
+
+ -  **Conseguir se conectar com uma porta USB**: co electron consegue rodar pacotes Node Js dentro do Chromium isso posibilita o uso do famoso [package serial-port](https://github.com/node-serialport/node-serialport#readme)
+ - **Ter um design simples**: com todo o poder do HTML 5 e do CSS 3 é possível construir layouts muito simples e intuitivos para a aplicação.
+
+## 2.2 Descrição da arquitetura do Electron
 A arquitetura do projeto segue as principais recomendações da documentação [oficial do Electron](https://electronjs.org/docs/tutorial/first-app), separando muito bem a aplicação com seus devidos [Main Process e Renderer Process](https://electronjs.org/docs/tutorial/application-architecture). O electron Js é divido em dois processos principais, o Main Process que é responsável por gerar e rodar o browser Chromium, ou seja ele cria a janela para o usuário, mostrando assim a primeira interface para o usuário. Além disso ele também executa o processos Node a medida que os Renderers Process precisam. Já o Renderer process é responsável por carregar o conteúdo que vai ser exibito para o usuário. 
 
 Todo projeto electron tem apenas um Main Process e N Renderer Process, conforme mostra a imagem abaixo:
 ![Imagem sobre os process do Electron](https://cdn-images-1.medium.com/max/1600/0*M9S7_PeCVzX8L3wh.png)
 
-A principal vantagem do electron como uma aplicação desktop cosntruida usando JS é a possibilidade do Main e dos Renderer process conseguirem executar processos que rodam apenas no Node, pois apesar de rodar em um browser (Chromium) ele não se comporta 100% como um, já que nos outros browsers interações com comadas de mais baixo nível do sistema não são possíveis.
+A principal vantagem do electron como uma aplicação desktop construida usando JS é a possibilidade do Main e dos Renderer process conseguirem executar processos que rodam apenas no Node, pois apesar de rodar em um browser (Chromium) ele não se comporta 100% como um, já que nos outros browsers interações com comadas de mais baixo nível do sistema não são possíveis.
 
 A imagem abaixo retrata como acontece o fluxo de interações entre as camadas do Electron Js
 ![Fluxo de interações do Electron JS](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/7afc2036-8820-4a4f-8b9a-b9daa58138be/chromiumdiagram-large-opt.png)
