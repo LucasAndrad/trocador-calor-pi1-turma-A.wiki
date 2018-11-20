@@ -18,13 +18,13 @@
 1.1. [Finalidade](#11-finalidade)  
 1.2. [Escopo](#12-escopo)  
 1.3. [Definições, Acrônimos e Abreviações](#13-Definições-Acrônimos-e-Abreviações)  
-1.4. [Referências](#14-referências)
 2. [Representação da Arquitetura](#2-representação-da-arquitetura)  
 2.1. [Metas e Restrições da Arquitetura](#21-Metas-e-Restrições-da-Arquitetura)  
 2.2. [Visão de Casos de Uso](#22-Visão-de-Casos-de-Uso)  
 2.3. [Visão Lógica](#23-Visão-Lógica)  
 3. [Tamanho e Desempenho](#3-Tamanho-e-Desempenho)
 4. [Qualidade](#4-Qualidade)
+5. [Referências](#5-Referências)
 
 # 1. Introdução
 
@@ -42,11 +42,6 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 - PI:  Projeto Integrador
 - UnB:  Universidade de Brasília
 
-
-## 1.4. Referências
-
- - [Artefato:  Documento de Arquitetura de Software](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_sadoc.htm)
- - [Diretriz: Documento de Arquitetura de Software](http://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/guidelines/software_architecture_document_F4C93435.html)
 # 2. Representação da Arquitetura
 A arquitetura do projeto segue as principais recomendações da documentação [oficial do Electron](https://electronjs.org/docs/tutorial/first-app), separando muito bem a aplicação com seus devidos [Main Process e Renderer Process](https://electronjs.org/docs/tutorial/application-architecture). O electron Js é divido em dois processos principais, o Main Process que é responsável por gerar e rodar o browser Chromium, ou seja ele cria a janela para o usuário, mostrando assim a primeira interface para o usuário. Além disso ele também executa o processos Node a medida que os Renderers Process precisam. Já o Renderer process é responsável por carregar o conteúdo que vai ser exibito para o usuário. 
 
@@ -80,3 +75,8 @@ O software suporta os seguintes requisitos de qualidade:
  - Interface fácil de manusear
  - Portável para diferentes arquiteturas
  - Comunicação fácil com um arduino via porta USB 
+
+## 5. Referências
+
+ - [Artefato:  Documento de Arquitetura de Software](http://www.funpar.ufpr.br:8080/rup/process/artifact/ar_sadoc.htm)
+ - [Diretriz: Documento de Arquitetura de Software](http://www.cin.ufpe.br/~gta/rup-vc/core.base_rup/guidances/guidelines/software_architecture_document_F4C93435.html)
