@@ -13,6 +13,8 @@
 | 27/09/2018 | 0.9 | Adição do tópico organização, Ágil e Scrum (8.2, 8.2.1 e 8.2.2) | Lucas Andrade |
 | 27/09/2018 | 0.9.1 | Correção do tópico Sobre a equipe (Tópico 8) | Henrique Martins |
 | 04/11/2018 | 1.0 | Refatoração do tópico 3.5, criação do 4.3, correção do tópico 7 e do 8.2 | Lucas Andrade |
+| 18/11/2018 | 1.2 | Refatoração do tópico 3, criação do 4.1.1 até 4.1.3 | Lucas Andrade |
+
 ## Sumário
 
 1. [Introdução](#1-introdução)  
@@ -35,8 +37,11 @@
 3.5. [Alternativas](#35-alternativas)
 4. [Visão geral do produto](#4-visão-geral-do-produto)  
 4.1. [Perspectiva do Produto](#41-perspectiva-do-produto)  
-4.2. [Dependências](#42-dependências)
-4.3. [Licenciamento e Instalação](#43-licenciamento-e-instalação)
+4.1.1 [Parte visual do produto](#411-parte-visual-do-produto)  
+4.1.2 [Tela 1 Trocador de calor](412-tela-1-trocador-de-calor)  
+4.1.3 [Tela 2 Simulação](413-tela-2-simulalção)  
+4.2. [Dependências](#42-dependências)  
+4.3. [Licenciamento e Instalação](#43-licenciamento-e-instalação)  
 5. [Restrições](#5-restrições)  
 5.1. [Restrições de Design](#51-restrições-de-design)  
 5.2. [Restrições de Implementação](#52-restrições-de-implementação)  
@@ -44,11 +49,11 @@
 6. [Faixas de qualidade](#6-faixas-de-qualidade)
 7. [Requisitos funcionais](#7-requisitos-funcionais)  
 7.1. [Requisitos de desempenho](#71-requisitos-de-desempenho) 
-8. [Sobre a equipe](#8-sobre-a-equipe)
-8.1. [Membros](#81-membros)
-8.2. [Organização](#82-organização)
-8.2.1. [Metodologia Ágil](#821-metodologia-ágil)
-8.2.2. [Scrum](#822-scrum)
+8. [Sobre a equipe](#8-sobre-a-equipe)  
+8.1. [Membros](#81-membros)  
+8.2. [Organização](#82-organização)   
+8.2.1. [Metodologia Ágil](#821-metodologia-ágil)  
+8.2.2. [Scrum](#822-scrum)  
 9. [Referências](#9-referências)
 
 # 1. Introdução
@@ -134,7 +139,9 @@ Algumas definições, acrônimos e abreviações são utilizadas neste projeto, 
 </table>
 
 ## 3.3. Ambiente de usuário  
-<p align="justify">O sistema será uma aplicação que rodará em ambiente próprio.</p>
+<p align="justify">
+O sistema será uma aplicação desktop que deve rodar nas principais plataformas, Windows, Linux e MacOs. Assim o ambiente do usuário é o mesmo de qualquer aplicação desktop.
+</p>
 
 ## 3.4. Perfis das Partes Interessadas e Usuários
 ### 3.4.1. Equipe de Desenvolvimento
@@ -218,8 +225,27 @@ Esse sistema tem como objetivo informar na tela do computador a variação de te
 Este software possuirá informações sobre a temperatura enviada pelos sensores, um gráfico contendo a variação de temperatura pelo tempo e o histórico das temperaturas registradas pelos sensores.
 </p>
 <p align="justify">
-O software foi implementado para melhor visualização destes dados coletados pelos sensores, podendo ser utilizados para analisar o funcionamento do Trocador de Calor por um período de tempo, vendo se o produto é eficiente ou não.
+O software foi implementado para melhor visualização destes dados coletados pelos sensores, podendo ser utilizados para analisar o funcionamento do Trocador de Calor por um período de tempo, e assim analisar se o produto é eficiente ou não.
 </p>
+
+### 4.1.1 Parte visual do produto
+<p align="justify">
+O software possui duas telas, a tela do com informações em tempo real do trocador de calor e uma segunda tela com um formulário que permite a simulação de uma troca de calor, com base nos cálculos fornecidos pela equipe de energia.
+</p>
+
+### 4.1.2 Tela 1 Trocador de calor
+<p align="justify">
+Na imagem abaixo podemos perceber ao lado direito uma imagem do trocador, com seus respectivos sensores, cada sensor é atualizado em tempo real (de acordo com as limitações do arduino) fornecendo assim as temperaturas do trocador para o usuário final. Ao lado esquerdo a aplicação possui um gráfico com os valores das temperaturas que foram "medidos" por cada sensor, assim é possível fornecer ao usuário um histórico do valores das temperaturas de cada sensor. Por fim temos alguns valores no canto inferior esquerdo (abaixo do gráfico), esses valores são os resultados dos cálculos de _"Queda de pressão no casco"_ e _"Desempenho térmico"_. Esses valores são calculados em tempo real a medida que novos valores são capturados pelos sensores.
+</p>
+
+![trocador_aba1](https://i.imgur.com/VwDCKaF.png)
+
+### 4.1.3 Tela 2 Simulação
+<p align="justify">
+A tela de simulação conta com um formulário com todos os valores necessários para os cálculos que simulam o comportamento do nosso trocador de calor físico. Assim o usuário pode ter uma noção de qual vai ser o comportamento esperado antes de usar o trocador de fato. Veja na imagem 2 abaixo.
+</p>
+
+![trocador_aba2](https://i.imgur.com/9SYrt5V.png)
 
 ## 4.2. Dependências
 - Computador com Windows, Linux ou MacOS;
